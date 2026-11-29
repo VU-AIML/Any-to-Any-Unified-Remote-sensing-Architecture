@@ -102,10 +102,6 @@ python cyclegan_baseline.py --all --epochs 40 --lpips --root /path/to/downloads
 python bbdm_baseline.py     --all --epochs 40 --lpips --sample_steps 50 --root /path/to/downloads
 ```
 
-## Evaluation and figures
-
-`make_figures.py` evaluates the three AURA variants on the full validation split with exactly the protocol of the baseline scripts (same seed, same 739 patches, same normalization), and produces the qualitative figures of the paper.
-
 ```bash
 cd src
 python make_figures.py --mode both --root /path/to/downloads \
@@ -123,16 +119,6 @@ The checkpoint folder must contain `cascade_clean.pth.tar` (full model), `ablati
   journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
   note    = {under review},
   year    = {2026}
-}
-
-@article{komurcu2026satjepadiff,
-  title   = {{Sat-JEPA-Diff}: Caption-Guided Zero-{RGB} Satellite Image Forecasting via Self-Supervised Diffusion},
-  author  = {K{\"o}m{\"u}rc{\"u}, K{\"u}r{\c{s}}at and Petkevicius, Linas},
-  journal = {IEEE Geoscience and Remote Sensing Letters},
-  volume  = {23},
-  pages   = {6014405},
-  year    = {2026},
-  doi     = {10.1109/LGRS.2026.3708464}
 }
 ```
 
