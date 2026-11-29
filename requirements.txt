@@ -1,0 +1,19 @@
+# install torch/torchvision first, matching your CUDA version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+numpy
+scipy
+rasterio
+pyyaml
+tqdm
+lpips
+safetensors
+matplotlib
+pynvml
+# diffusion components used by hybrid_translation.py
+diffusers
+transformers
+peft
+accelerate
+# data download (Google Earth Engine)
+earthengine-api
+requests
